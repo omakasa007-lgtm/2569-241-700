@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <div> 
+    <h1>Configure your plan</h1>
+    <fieldset >
+      <form >
+        <input type="radio" id="basic" name="plan" value="basic">
+      <p>Pro monthly USD 20.00 </p>
+      <p style="font-size: 12px;">Billed annually </p>
+        </form>
+    </fieldset>
+
+    <fieldset>
+      <input type="radio" id="basic" name="plan" value="basic">
+      <p>Pro monthly USD 200.00 </p>
+      <p style="font-size: 12px;">Billed annually </p>
+    </fieldset>
+  </div>
+
+  <div>
+    <h3>Billing information</h3>
+    <from>
+      <label for="full_name">Full Name</label><br>
+      <input type="text" id="full_name" name="full_name" style="width: 300px;">
+      <br>
+
+      <br><label for="country">Country or region</label><br>
+      <select id="country" name="country" style="width: 300px;">
+        <option value="thailand">Thailand</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option></select><br><br>
+
+       <label for="address">Address line 1</label><br>
+       <input type="text" id="address" name="address" style="width: 300px;"><br><br>
+
+        <label for="business_name">Business name </label><br>
+        <input type="text" id="business_name" name="business_name" style="width: 300px;" placeholder="Company (optional)"><br><br>
+
+         <label for ="Tax_ID">Tax ID</label><br> 
+         <select id="Tax_ID" name="Tax_ID" style="width: 300px;">
+          <option value="Thailand">Thailand</option>
+          <option value="USA">USA</option>
+          <option value="UK">UK</option></select>
+
+          <label for="VAT" >VAT number</label>
+          <input type="text" id="VAT" name="VAT" style="width: 300px;" placeholder="1234567891234 (optional)">
+          
+          <br><br><label for="Use a different name on invoices (optional)">Use a different name on invoices (optional)</label><br>
+          <input type="text" id="Use a different name on invoices (optional)" name="Use a different name on invoices (optional)" style="width: 300px;" ><br><br>
+       </from>
+      </div>
+      <div>
+        <h3>Payment method</h3>
+        <p>
+        <label for="card_number">Card number</label><br>
+        <input type="text" id="card_number" name="card_number" style="width: 300px;" placeholder="1234 1234 1234 1234"><br><br>
+        <label for="date">Expiration date</label>
+        <input type="text" id="date" name="date" style="width: 300px;" placeholder="MM/YY">
+        <label for="cvc">Security code</label>
+        <input type="text" id="cvc" name="cvc" style="width: 300px;" placeholder="CVC"><br><br>
+        <input type="checkbox" id="save_card" name="save_card">
+        <label for="save_card">Save this card for future payments</label><br><br>
+      </p>
+      </div>
+      <div>
+        <h3>Pro</h3>
+        <p>Research, code, and organize<br>
+          Pro monthly $20.00<br>
+          Subtotal $20.00<br>
+          Tax $1.40<br>
+          Total due today $21.40 <br>
+        </p>
+      </div>
+      <fieldset>
+        <p>Your subscription will auto-renew on Jan 9, 2027. You will be charged $20.00/month + tax.</p>
+      </fieldset>
+      <div><input type="checkbox" id="save_card" name="save_card">
+        <label for="save_card">You agree that Anthropic will charge your card in the amount above now and on a recurring monthly basis until you cancel in accordance with our terms. You can cancel at any time in your account settings.</label><br><br>
+      </div>
+
+
+
+      <div>
+        <button type="submit">Subscribe</button>
+      </div>
+    </body>
+    </html>
